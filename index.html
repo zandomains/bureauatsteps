@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bureau At Steps — Architecture & Design</title>
+  <meta name="description" content="Bureau At Steps — Conception d'espace, plans d'architecture et rendus 3D premium." />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap>" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Tailwind resets that may conflict — keep our custom vars */
+    *, *::before, *::after { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════ LOADER ═══════════════ -->
+<div id="loader">
+  <div class="loader-logo">BUREAU <span>AT</span> STEPS</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+  <div class="loader-num">0%</div>
+</div>
+
+<!-- ═══════════════ CURSOR ═══════════════ -->
+<div id="cursor">
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+</div>
+
+<!-- ═══════════════ NAVIGATION ═══════════════ -->
+<nav>
+  <a href="#" class="nav-logo" data-page="accueil">BUREAU <span>AT</span> STEPS</a>
+  <ul class="nav-links">
+    <li><a href="#" data-page="accueil" class="active">Accueil</a></li>
+    <li><a href="#" data-page="projets">Projets</a></li>
+    <li><a href="#" data-page="blog">Actualités</a></li>
+    <li><a href="#" data-page="contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta" data-page="contact">Démarrer un projet</button>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- mobile menu -->
+<div class="mobile-menu">
+  <a href="#" data-page="accueil">Accueil</a>
+  <a href="#" data-page="projets">Projets</a>
+  <a href="#" data-page="blog">Actualités</a>
+  <a href="#" data-page="contact">Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE : ACCUEIL
+═══════════════════════════════════════════ -->
+<div id="page-accueil" class="page">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+
+    <!-- right image panel -->
+    <div class="hero-image-wrap">
+      <img src="01.jpg" alt="Intérieur architectural Bureau At Steps" />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- decorative lines -->
+    <div class="hero-line hero-line-h" style="top: 38%; animation-delay: 0.5s;"></div>
+    <div class="hero-line hero-line-v" style="left: 42%; animation-delay: 1s;"></div>
+
+    <!-- content -->
+    <div class="hero-tag">Cabinet d'Architecture &amp; Design</div>
+    <h1 class="hero-title">
+      Concevoir<br /><em>l'espace</em><br />de demain.
+    </h1>
+    <p class="hero-sub">
+      Plans architecturaux, aménagement d'espace et rendus 3D photorealistes.<br />
+      Chaque projet est une signature.
+    </p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary" data-page="projets"><span>Voir nos projets</span></a>
+      <a href="#" class="btn-ghost" data-page="contact">Nous contacter</a>
+    </div>
+
+    <!-- stats — right side -->
+    <div class="hero-counter">
+      <div class="hero-stat">
+        <div class="stat-num" data-count="120" data-suffix="+">0+</div>
+        <div class="stat-label">Projets réalisés</div>
+      </div>
+      <div class="hero-stat">
+        <div class="stat-num" data-count="8" data-suffix=" ans">0 ans</div>
+        <div class="stat-label">D'expertise</div>
+      </div>
+      <div class="hero-stat">
+        <div class="stat-num" data-count="14" data-suffix="">0</div>
+        <div class="stat-label">Prix d'architecture</div>
+      </div>
+    </div>
+
+    <!-- scroll indicator -->
+    <div class="hero-scroll">
+      <div class="hero-scroll-text">Défiler</div>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-item">Architecture Résidentielle</div>
+      <div class="marquee-item">Design Commercial</div>
+      <div class="marquee-item">Rendu 3D</div>
+      <div class="marquee-item">Aménagement Intérieur</div>
+      <div class="marquee-item">Plans Techniques</div>
+      <div class="marquee-item">Urbanisme</div>
+      <div class="marquee-item">Architecture Résidentielle</div>
+      <div class="marquee-item">Design Commercial</div>
+      <div class="marquee-item">Rendu 3D</div>
+      <div class="marquee-item">Aménagement Intérieur</div>
+      <div class="marquee-item">Plans Techniques</div>
+      <div class="marquee-item">Urbanisme</div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section style="padding-top: 120px; padding-bottom: 120px; padding-left: 52px; padding-right: 52px; position: relative;">
+    <div class="bg-text" data-parallax="0.15">SERVICES</div>
+    <div class="reveal">
+      <div class="sec-tag">Ce que nous faisons</div>
+      <h2 class="sec-title">Notre expertise,<br /><em>votre vision</em></h2>
+    </div>
+
+    <div class="services-grid" style="margin-top: 72px;">
+      <!-- Card 1 -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">01</div>
+        <svg class="service-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1">
+          <rect x="4" y="8" width="36" height="28" rx="1"/>
+          <line x1="4" y1="16" x2="40" y2="16"/>
+          <line x1="18" y1="16" x2="18" y2="36"/>
+          <line x1="10" y1="22" x2="15" y2="22"/>
+          <line x1="10" y1="27" x2="15" y2="27"/>
+          <line x1="10" y1="32" x2="15" y2="32"/>
+        </svg>
+        <div class="service-name">Plans Architecturaux</div>
+        <div class="service-desc">Conception de plans techniques précis — permis de construire, plans d'exécution et dossiers complets pour tous types de projets.</div>
+        <div class="service-arrow">En savoir plus →</div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">02</div>
+        <svg class="service-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M8 36 L22 10 L36 36Z"/>
+          <line x1="15" y1="28" x2="29" y2="28"/>
+          <circle cx="22" cy="22" r="3"/>
+        </svg>
+        <div class="service-name">Rendu 3D &amp; Visualisation</div>
+        <div class="service-desc">Images de synthèse photoréalistes, animations et visites virtuelles qui donnent vie à vos projets avant même le premier coup de pioche.</div>
+        <div class="service-arrow">En savoir plus →</div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-num">03</div>
+        <svg class="service-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1">
+          <rect x="6" y="6" width="32" height="32" rx="1"/>
+          <rect x="14" y="14" width="16" height="16" rx="1"/>
+          <line x1="14" y1="6" x2="14" y2="14"/>
+          <line x1="30" y1="6" x2="30" y2="14"/>
+          <line x1="6" y1="30" x2="14" y2="30"/>
+          <line x1="30" y1="30" x2="38" y2="30"/>
+        </svg>
+        <div class="service-name">Aménagement d'Espace</div>
+        <div class="service-desc">Optimisation et scénarisation des espaces intérieurs et extérieurs pour maximiser fonctionnalité, confort et esthétique.</div>
+        <div class="service-arrow">En savoir plus →</div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">04</div>
+        <svg class="service-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="22" cy="22" r="16"/>
+          <path d="M22 6 L22 38 M6 22 L38 22"/>
+          <ellipse cx="22" cy="22" rx="8" ry="16"/>
+        </svg>
+        <div class="service-name">Design d'Intérieur</div>
+        <div class="service-desc">Sélection des matériaux, palettes de couleurs, mobilier et luminaires — un design cohérent du sol au plafond.</div>
+        <div class="service-arrow">En savoir plus →</div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">05</div>
+        <svg class="service-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M6 38 L6 18 L22 8 L38 18 L38 38Z"/>
+          <rect x="16" y="26" width="12" height="12"/>
+          <line x1="22" y1="8" x2="22" y2="26"/>
+        </svg>
+        <div class="service-name">Architecture Résidentielle</div>
+        <div class="service-desc">Villas contemporaines, maisons individuelles et projets multi-logements — de la conception à la livraison clé en main.</div>
+        <div class="service-arrow">En savoir plus →</div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-num">06</div>
+        <svg class="service-icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1">
+          <rect x="4" y="28" width="36" height="10"/>
+          <rect x="10" y="16" width="24" height="12"/>
+          <rect x="16" y="8" width="12" height="8"/>
+          <line x1="22" y1="4" x2="22" y2="8"/>
+        </svg>
+        <div class="service-name">Architecture Commerciale</div>
+        <div class="service-desc">Bureaux, commerces, hôtels et bâtiments institutionnels — des espaces qui reflètent votre identité de marque.</div>
+        <div class="service-arrow">En savoir plus →</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECT -->
+  <section style="padding: 0 52px 120px; position: relative;">
+    <div class="reveal" style="margin-bottom: 48px;">
+      <div class="sec-tag">Projet à la une</div>
+      <h2 class="sec-title">Une <em>réalisation</em><br />emblématique</h2>
+    </div>
+    <div class="featured-project reveal">
+      <div class="featured-img">
+        <img src="01.jpg" alt="Villa Contemporaine — Bureau At Steps" />
+      </div>
+      <div class="featured-info">
+        <div>
+          <div class="featured-meta">Résidentiel · 2024 · Rabat, Maroc</div>
+          <h3 class="featured-title">Villa Lumière — Résidence Privée</h3>
+          <p class="featured-desc">
+            Un dialogue subtil entre intérieur et extérieur. Des arches monumentales invitent la lumière naturelle à sculpter l'espace au fil des heures. Les volumes épurés et les matières nobles — travertin, bois fumé, lin — créent une atmosphère de sérénité absolue.
+          </p>
+          <div class="featured-tags">
+            <span class="tag">Résidentiel</span>
+            <span class="tag">480 m²</span>
+            <span class="tag">Rendu 3D</span>
+            <span class="tag">Clé en main</span>
+          </div>
+        </div>
+        <a href="#" class="btn-primary" data-page="projets"><span>Voir le projet complet</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process-section" style="padding: 120px 52px;">
+    <div class="reveal">
+      <div class="sec-tag">Notre méthode</div>
+      <h2 class="sec-title">Un processus<br /><em>rigoureux</em></h2>
+    </div>
+    <div class="process-list">
+      <div class="process-step reveal reveal-delay-1">
+        <div class="process-num">01</div>
+        <div class="process-name">Écoute &amp; Analyse</div>
+        <div class="process-desc">Compréhension approfondie de vos besoins, contraintes du site et ambitions du projet. Un brief précis est la fondation de tout chef-d'œuvre.</div>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="process-num">02</div>
+        <div class="process-name">Concept &amp; Esquisse</div>
+        <div class="process-desc">Exploration créative, moodboards et premières esquisses. Nous définissons ensemble la direction architecturale et esthétique.</div>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="process-num">03</div>
+        <div class="process-name">Plans &amp; Rendus 3D</div>
+        <div class="process-desc">Élaboration des plans techniques complets et création de visualisations 3D photoréalistes pour valider chaque détail.</div>
+      </div>
+      <div class="process-step reveal reveal-delay-4">
+        <div class="process-num">04</div>
+        <div class="process-name">Livraison &amp; Suivi</div>
+        <div class="process-desc">Remise des dossiers finaux, accompagnement administratif et suivi de chantier jusqu'à la parfaite réalisation de votre vision.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKETCH SECTION -->
+  <section style="padding: 0 52px 120px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+    <div class="reveal">
+      <img src="02.jpg" alt="Esquisse architecturale Bureau At Steps" style="width:100%; filter: brightness(0.85) contrast(1.1); border: 1px solid var(--stroke);" />
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div class="sec-tag">Notre philosophie</div>
+      <h2 class="sec-title" style="margin-bottom: 28px;">Du <em>trait</em> à<br />la réalité</h2>
+      <p style="font-family: var(--f-sans); font-weight: 500; font-size: 0.88rem; line-height: 2; color: var(--muted); margin-bottom: 20px;">
+        Chaque ligne tracée porte une intention. Notre approche débute avec l'esquisse — geste libre et intuitif — avant d'évoluer vers des plans d'exécution millimétrés et des rendus d'une précision photographique.
+      </p>
+      <p style="font-family: var(--f-sans); font-weight: 500; font-size: 0.88rem; line-height: 2; color: var(--muted); margin-bottom: 40px;">
+        Bureau At Steps allie rigueur technique et sensibilité artistique pour concevoir des espaces qui transcendent les attentes — des lieux où il fait bon vivre, travailler et se ressourcer.
+      </p>
+      <a href="#" class="btn-primary" data-page="contact"><span>Démarrer votre projet</span></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">BUREAU <span>AT</span> STEPS</div>
+        <div class="footer-tagline">« L'architecture, c'est la volonté<br />d'une époque traduite en espace. »</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#" data-page="accueil">Accueil</a></li>
+          <li><a href="#" data-page="projets">Projets</a></li>
+          <li><a href="#" data-page="blog">Actualités</a></li>
+          <li><a href="#" data-page="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Plans Architecturaux</a></li>
+          <li><a href="#">Rendu 3D</a></li>
+          <li><a href="#">Design Intérieur</a></li>
+          <li><a href="#">Urbanisme</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="mailto:contact@bureauat steps.ma">contact@bureausteps.ma</a></li>
+          <li><a href="tel:+212600000000">+212 6 00 00 00 00</a></li>
+          <li><a href="#">Rabat, Maroc</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Bureau At Steps. Tous droits réservés.</div>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-accueil -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE : PROJETS
+═══════════════════════════════════════════ -->
+<div id="page-projets" class="page">
+
+  <div class="portfolio-header">
+    <div class="sec-tag reveal">Notre Portfolio</div>
+    <h1 class="sec-title reveal" style="font-size: clamp(3rem, 6vw, 5.5rem); margin-top: 12px;">
+      Chaque projet,<br /><em>une histoire</em>
+    </h1>
+    <p class="reveal" style="font-family: var(--f-sans); font-weight: 500; font-size: 0.88rem; line-height: 2; color: var(--muted); max-width: 500px; margin-top: 24px;">
+      De la résidence privée aux complexes commerciaux, découvrez l'étendue de notre savoir-faire à travers des réalisations qui ont marqué les esprits.
+    </p>
+  </div>
+
+  <!-- filters -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">Tous</button>
+    <button class="filter-btn" data-filter="residentiel">Résidentiel</button>
+    <button class="filter-btn" data-filter="commercial">Commercial</button>
+    <button class="filter-btn" data-filter="interieur">Intérieur</button>
+    <button class="filter-btn" data-filter="urbanisme">Urbanisme</button>
+  </div>
+
+  <!-- grid -->
+  <div class="projects-grid">
+
+    <!-- Project 1 — wide -->
+    <div class="project-card wide reveal" data-cat="residentiel">
+      <img src="01.jpg" alt="Villa Lumière" />
+      <div class="project-overlay">
+        <div class="project-cat">Résidentiel</div>
+        <div class="project-name">Villa Lumière — Résidence Privée</div>
+        <div class="project-year">2024 · Rabat</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card tall reveal reveal-delay-1" data-cat="interieur">
+      <img src="01.jpg" alt="Appartement Zenith" style="object-position: center top;" />
+      <div class="project-overlay">
+        <div class="project-cat">Intérieur</div>
+        <div class="project-name">Appartement Zénith</div>
+        <div class="project-year">2024 · Casablanca</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card reveal reveal-delay-2" data-cat="commercial">
+      <img src="02.jpg" alt="Siège Social Agora" />
+      <div class="project-overlay">
+        <div class="project-cat">Commercial</div>
+        <div class="project-name">Siège Social Agora</div>
+        <div class="project-year">2023 · Kénitra</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card reveal reveal-delay-1" data-cat="residentiel">
+      <img src="02.jpg" alt="Maison Horizon" />
+      <div class="project-overlay">
+        <div class="project-cat">Résidentiel</div>
+        <div class="project-name">Maison Horizon</div>
+        <div class="project-year">2023 · Marrakech</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card reveal reveal-delay-2" data-cat="urbanisme">
+      <img src="01.jpg" alt="Place Centrale" style="object-position: center 30%;" />
+      <div class="project-overlay">
+        <div class="project-cat">Urbanisme</div>
+        <div class="project-name">Place Centrale Nouvelle Ville</div>
+        <div class="project-year">2022 · Tanger</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 6 — wide -->
+    <div class="project-card wide reveal reveal-delay-3" data-cat="commercial">
+      <img src="02.jpg" alt="Centre Commercial" />
+      <div class="project-overlay">
+        <div class="project-cat">Commercial</div>
+        <div class="project-name">Mall Éclat — Centre Commercial</div>
+        <div class="project-year">2022 · Fès</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 7 -->
+    <div class="project-card tall reveal reveal-delay-1" data-cat="interieur">
+      <img src="01.jpg" alt="Suite Palmeraie" />
+      <div class="project-overlay">
+        <div class="project-cat">Intérieur</div>
+        <div class="project-name">Suite Palmeraie Hôtel</div>
+        <div class="project-year">2021 · Marrakech</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 8 -->
+    <div class="project-card reveal reveal-delay-2" data-cat="residentiel">
+      <img src="02.jpg" alt="Duplex Panorama" />
+      <div class="project-overlay">
+        <div class="project-cat">Résidentiel</div>
+        <div class="project-name">Duplex Panorama</div>
+        <div class="project-year">2021 · Agadir</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+    <!-- Project 9 -->
+    <div class="project-card reveal reveal-delay-3" data-cat="commercial">
+      <img src="01.jpg" alt="Showroom Auto" style="object-position: center 60%;" />
+      <div class="project-overlay">
+        <div class="project-cat">Commercial</div>
+        <div class="project-name">Showroom Prestige Auto</div>
+        <div class="project-year">2020 · Rabat</div>
+        <div class="project-view">Voir le projet →</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">BUREAU <span>AT</span> STEPS</div>
+        <div class="footer-tagline">« L'architecture, c'est la volonté<br />d'une époque traduite en espace. »</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#" data-page="accueil">Accueil</a></li>
+          <li><a href="#" data-page="projets">Projets</a></li>
+          <li><a href="#" data-page="blog">Actualités</a></li>
+          <li><a href="#" data-page="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Plans Architecturaux</a></li>
+          <li><a href="#">Rendu 3D</a></li>
+          <li><a href="#">Design Intérieur</a></li>
+          <li><a href="#">Urbanisme</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="#">contact@bureausteps.ma</a></li>
+          <li><a href="#">+212 6 00 00 00 00</a></li>
+          <li><a href="#">Rabat, Maroc</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Bureau At Steps. Tous droits réservés.</div>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-projets -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE : BLOG
+═══════════════════════════════════════════ -->
+<div id="page-blog" class="page">
+
+  <div class="blog-header">
+    <div class="sec-tag reveal">Actualités &amp; Inspirations</div>
+    <h1 class="sec-title reveal" style="font-size: clamp(3rem, 6vw, 5.5rem); margin-top: 12px;">
+      Le blog<br /><em>Bureau At Steps</em>
+    </h1>
+    <p class="reveal" style="font-family: var(--f-sans); font-weight: 500; font-size: 0.88rem; line-height: 2; color: var(--muted); max-width: 480px; margin-top: 24px;">
+      Tendances, retours d'expériences et réflexions sur l'architecture contemporaine — une fenêtre ouverte sur notre vision du monde construit.
+    </p>
+  </div>
+
+  <!-- BLOG GRID -->
+  <div class="blog-grid">
+
+    <!-- Article 1 — featured (span full width using inline grid override) -->
+    <div class="blog-card reveal" style="grid-column: span 3; display: grid; grid-template-columns: 1fr 1fr;">
+      <div class="blog-img" style="height: auto; min-height: 340px;">
+        <img src="01.jpg" alt="Tendances 2025" />
+      </div>
+      <div class="blog-body" style="padding: 56px 48px; display: flex; flex-direction: column; justify-content: center;">
+        <div class="blog-meta">
+          <span class="blog-cat">Tendances</span>
+          <span class="blog-date">15 Juin 2025</span>
+        </div>
+        <h2 class="blog-title" style="font-size: 2rem; margin-bottom: 20px;">L'architecture biophilique : quand la nature dicte la forme</h2>
+        <p class="blog-excerpt">En 2025, la connexion entre bâti et nature s'impose comme le paradigme dominant. Lumière naturelle, matières organiques, jardins intégrés — découvrez comment Bureau At Steps intègre ces principes dans chaque projet.</p>
+        <span class="blog-read">Lire l'article</span>
+      </div>
+    </div>
+
+    <!-- Article 2 -->
+    <div class="blog-card reveal reveal-delay-1">
+      <div class="blog-img">
+        <img src="02.jpg" alt="Rendu 3D" />
+      </div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-cat">Technique</span>
+          <span class="blog-date">28 Mai 2025</span>
+        </div>
+        <h3 class="blog-title">Rendu 3D vs. Réalité : notre processus de validation visuelle</h3>
+        <p class="blog-excerpt">Comment nos rendus photorealistes permettent aux clients de valider chaque détail avant la construction, évitant surprises et surcoûts.</p>
+        <span class="blog-read">Lire l'article</span>
+      </div>
+    </div>
+
+    <!-- Article 3 -->
+    <div class="blog-card reveal reveal-delay-2">
+      <div class="blog-img">
+        <img src="01.jpg" alt="Matériaux nobles" style="object-position: center 30%;" />
+      </div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-cat">Design</span>
+          <span class="blog-date">10 Mai 2025</span>
+        </div>
+        <h3 class="blog-title">Travertin, laiton, lin : l'éloge des matières nobles en architecture d'intérieur</h3>
+        <p class="blog-excerpt">Un retour aux sources des matériaux naturels qui marquent les intérieurs contemporains de leur empreinte intemporelle.</p>
+        <span class="blog-read">Lire l'article</span>
+      </div>
+    </div>
+
+    <!-- Article 4 -->
+    <div class="blog-card reveal reveal-delay-3">
+      <div class="blog-img">
+        <img src="02.jpg" alt="Architecture durable" />
+      </div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-cat">Durabilité</span>
+          <span class="blog-date">22 Avril 2025</span>
+        </div>
+        <h3 class="blog-title">Architecture durable au Maroc : enjeux et opportunités pour 2025</h3>
+        <p class="blog-excerpt">Le secteur du bâtiment représente 40% de la consommation énergétique mondiale. Comment concevoir autrement ?</p>
+        <span class="blog-read">Lire l'article</span>
+      </div>
+    </div>
+
+    <!-- Article 5 -->
+    <div class="blog-card reveal reveal-delay-1">
+      <div class="blog-img">
+        <img src="01.jpg" alt="Petit espace" style="object-position: center 80%;" />
+      </div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-cat">Aménagement</span>
+          <span class="blog-date">5 Avril 2025</span>
+        </div>
+        <h3 class="blog-title">Optimiser un petit espace : nos 7 stratégies d'architecte</h3>
+        <p class="blog-excerpt">La contrainte comme moteur de créativité — nos experts partagent leurs astuces pour agrandir visuellement et fonctionnellement les petits volumes.</p>
+        <span class="blog-read">Lire l'article</span>
+      </div>
+    </div>
+
+    <!-- Article 6 -->
+    <div class="blog-card reveal reveal-delay-2">
+      <div class="blog-img">
+        <img src="02.jpg" alt="Couleurs 2025" />
+      </div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span class="blog-cat">Tendances</span>
+          <span class="blog-date">18 Mars 2025</span>
+        </div>
+        <h3 class="blog-title">Palettes de couleurs 2025 : le grand retour des teintes terreuses</h3>
+        <p class="blog-excerpt">Ocre, argile, sable et vert sauge — les couleurs de la terre s'invitent dans nos intérieurs pour ancrer, réchauffer et ressourcer.</p>
+        <span class="blog-read">Lire l'article</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- NEWSLETTER -->
+  <section style="padding: 100px 52px; background: #0c0b09; border-top: 1px solid var(--stroke);">
+    <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+      <div class="sec-tag reveal" style="justify-content: center;">Newsletter</div>
+      <h2 class="sec-title reveal" style="margin-bottom: 20px; text-align: center;">Restez <em>inspiré</em></h2>
+      <p class="reveal" style="font-family: var(--f-sans); font-weight: 500; font-size: 0.85rem; line-height: 2; color: var(--muted); margin-bottom: 40px;">
+        Recevez nos derniers articles, projets et tendances architecturales directement dans votre boîte mail.
+      </p>
+      <div class="reveal" style="display: flex; gap: 0; border: 1px solid var(--stroke);">
+        <input type="email" placeholder="votre@email.com"
+          style="flex: 1; background: none; border: none; padding: 16px 24px; color: var(--paper); font-family: var(--f-sans); font-weight: 500; font-size: 0.88rem; outline: none; cursor: none;" />
+        <button class="nav-cta" style="border: none; white-space: nowrap; cursor: none;">S'abonner</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">BUREAU <span>AT</span> STEPS</div>
+        <div class="footer-tagline">« L'architecture, c'est la volonté<br />d'une époque traduite en espace. »</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#" data-page="accueil">Accueil</a></li>
+          <li><a href="#" data-page="projets">Projets</a></li>
+          <li><a href="#" data-page="blog">Actualités</a></li>
+          <li><a href="#" data-page="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Catégories</div>
+        <ul class="footer-links">
+          <li><a href="#">Tendances</a></li>
+          <li><a href="#">Technique</a></li>
+          <li><a href="#">Design</a></li>
+          <li><a href="#">Durabilité</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="#">contact@bureausteps.ma</a></li>
+          <li><a href="#">+212 6 00 00 00 00</a></li>
+          <li><a href="#">Rabat, Maroc</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Bureau At Steps. Tous droits réservés.</div>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-blog -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE : CONTACT
+═══════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+
+  <div class="contact-wrap">
+
+    <!-- LEFT INFO -->
+    <div class="contact-left">
+      <div>
+        <div class="sec-tag reveal">Parlons de votre projet</div>
+        <h1 class="sec-title reveal" style="font-size: clamp(2.8rem, 5vw, 4.5rem); margin-top: 12px;">
+          Construisons<br /><em>ensemble</em>
+        </h1>
+        <p class="reveal" style="font-family: var(--f-sans); font-weight: 500; font-size: 0.88rem; line-height: 2; color: var(--muted); margin-top: 24px; max-width: 380px;">
+          Que vous ayez un projet précis ou une simple envie, notre équipe est là pour vous écouter et vous guider vers la meilleure solution architecturale.
+        </p>
+      </div>
+
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-label">Adresse</div>
+          <div class="contact-val">12 Avenue Hassan II, Rabat, Maroc</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Téléphone</div>
+          <div class="contact-val">+212 6 00 00 00 00</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <div class="contact-val">contact@bureausteps.ma</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Horaires</div>
+          <div class="contact-val">Lun–Ven · 09h00 – 18h00</div>
+        </div>
+      </div>
+
+      <!-- social -->
+      <div class="reveal" style="display: flex; gap: 20px; padding-top: 40px;">
+        <a href="#" style="font-family: var(--f-cond); font-weight: 500; font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--muted); text-decoration: none; cursor: none; transition: color 0.3s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--muted)'">Instagram</a>
+        <a href="#" style="font-family: var(--f-cond); font-weight: 500; font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--muted); text-decoration: none; cursor: none; transition: color 0.3s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--muted)'">LinkedIn</a>
+        <a href="#" style="font-family: var(--f-cond); font-weight: 500; font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--muted); text-decoration: none; cursor: none; transition: color 0.3s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--muted)'">Behance</a>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="contact-right">
+      <div class="reveal" style="margin-bottom: 52px;">
+        <div class="sec-tag">Formulaire de contact</div>
+        <p style="font-family: var(--f-serif); font-style: italic; font-size: 1.1rem; color: var(--muted); margin-top: 8px;">Réponse sous 24h ouvrées</p>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row reveal">
+          <div class="form-group">
+            <label class="form-label" for="prenom">Prénom</label>
+            <input class="form-input" type="text" id="prenom" name="prenom" placeholder="Votre prénom" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="nom">Nom</label>
+            <input class="form-input" type="text" id="nom" name="nom" placeholder="Votre nom" required />
+          </div>
+        </div>
+
+        <div class="form-group reveal reveal-delay-1">
+          <label class="form-label" for="email">Adresse Email</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="votre@email.com" required />
+        </div>
+
+        <div class="form-group reveal reveal-delay-2">
+          <label class="form-label" for="telephone">Téléphone</label>
+          <input class="form-input" type="tel" id="telephone" name="telephone" placeholder="+212 6 00 00 00 00" />
+        </div>
+
+        <div class="form-group reveal reveal-delay-2">
+          <label class="form-label" for="service">Type de projet</label>
+          <select class="form-select" id="service" name="service">
+            <option value="" disabled selected>Sélectionnez un service</option>
+            <option value="residentiel">Architecture Résidentielle</option>
+            <option value="commercial">Architecture Commerciale</option>
+            <option value="interieur">Design Intérieur</option>
+            <option value="3d">Rendu 3D uniquement</option>
+            <option value="plans">Plans Techniques</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="form-group reveal reveal-delay-3">
+          <label class="form-label" for="budget">Budget estimé</label>
+          <select class="form-select" id="budget" name="budget">
+            <option value="" disabled selected>Fourchette budgétaire</option>
+            <option value="moins-50">Moins de 50 000 MAD</option>
+            <option value="50-150">50 000 – 150 000 MAD</option>
+            <option value="150-500">150 000 – 500 000 MAD</option>
+            <option value="plus-500">Plus de 500 000 MAD</option>
+            <option value="nd">Non défini pour l'instant</option>
+          </select>
+        </div>
+
+        <div class="form-group reveal reveal-delay-3">
+          <label class="form-label" for="message">Décrivez votre projet</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="Parlez-nous de votre vision, de vos contraintes, de vos délais..." rows="5" required></textarea>
+        </div>
+
+        <!-- RGPD -->
+        <div class="reveal" style="margin-bottom: 32px; display: flex; gap: 14px; align-items: flex-start;">
+          <input type="checkbox" id="rgpd" name="rgpd" required
+            style="margin-top: 3px; accent-color: var(--accent); cursor: none;" />
+          <label for="rgpd" style="font-family: var(--f-sans); font-weight: 500; font-size: 0.75rem; line-height: 1.7; color: var(--muted); cursor: none;">
+            J'accepte que Bureau At Steps utilise mes données pour traiter ma demande et me recontacter. Aucune donnée ne sera partagée avec des tiers.
+          </label>
+        </div>
+
+        <button type="submit" class="btn-submit reveal reveal-delay-4">
+          <span>Envoyer le message →</span>
+        </button>
+      </form>
+
+      <!-- SUCCESS STATE -->
+      <div class="form-success">
+        <div class="success-icon" style="color: var(--accent);">✓</div>
+        <h3 style="font-family: var(--f-serif); font-weight: 500; font-size: 2rem; margin-bottom: 16px;">Message envoyé !</h3>
+        <p style="font-family: var(--f-sans); font-weight: 500; font-size: 0.85rem; line-height: 2; color: var(--muted); max-width: 380px; margin: 0 auto 32px;">
+          Merci pour votre message. Notre équipe vous répondra dans les 24 heures ouvrées. Nous avons hâte de découvrir votre projet.
+        </p>
+        <button onclick="window.location.reload()" class="btn-primary"><span>Nouveau message</span></button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MAP PLACEHOLDER -->
+  <div style="height: 320px; background: #0c0b09; border-top: 1px solid var(--stroke); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+    <!-- Stylized map grid -->
+    <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(200,184,154,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(200,184,154,0.05) 1px, transparent 1px); background-size: 40px 40px;"></div>
+    <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, #0c0b09 80%);"></div>
+    <div style="position: relative; text-align: center;">
+      <div style="width: 16px; height: 16px; background: var(--accent); border-radius: 50%; margin: 0 auto 16px; box-shadow: 0 0 0 8px rgba(154,122,82,0.2), 0 0 0 16px rgba(154,122,82,0.08); animation: pulse 2s ease-in-out infinite;"></div>
+      <div style="font-family: var(--f-cond); font-weight: 500; font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--muted);">12 Avenue Hassan II · Rabat, Maroc</div>
+    </div>
+    <style>
+      @keyframes pulse {
+        0%, 100% { box-shadow: 0 0 0 8px rgba(154,122,82,0.2), 0 0 0 16px rgba(154,122,82,0.08); }
+        50% { box-shadow: 0 0 0 14px rgba(154,122,82,0.15), 0 0 0 28px rgba(154,122,82,0.05); }
+      }
+    </style>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">BUREAU <span>AT</span> STEPS</div>
+        <div class="footer-tagline">« L'architecture, c'est la volonté<br />d'une époque traduite en espace. »</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#" data-page="accueil">Accueil</a></li>
+          <li><a href="#" data-page="projets">Projets</a></li>
+          <li><a href="#" data-page="blog">Actualités</a></li>
+          <li><a href="#" data-page="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Plans Architecturaux</a></li>
+          <li><a href="#">Rendu 3D</a></li>
+          <li><a href="#">Design Intérieur</a></li>
+          <li><a href="#">Urbanisme</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="#">contact@bureausteps.ma</a></li>
+          <li><a href="#">+212 6 00 00 00 00</a></li>
+          <li><a href="#">Rabat, Maroc</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Bureau At Steps. Tous droits réservés.</div>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-contact -->
+
+<script src="main.js"></script>
+</body>
+</html>
